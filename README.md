@@ -4,10 +4,10 @@ Just like Homers epic of the journey of Odysseus, This is my documentation of hi
 
 
 Goals:
-  1. Learn Python for scripting and automating by CS50P
-  2. Learn Linux using OverTheWire Bandit
+  1. Learn Python using the book Automate the Boring Stuff
+  2. Learn Linux using LinuxJourney and do what you learnt on OverTheWire Bandit
   3. Network+ and Security+ by Professor Messer
-  4. THM for a somewhat structural learning
+  4. Start getting familiar with popular tools like Metasploit, Portswigger and Wireshark
   5. Base HTML, JavaScript and SQL using FreeCodeCamp
   6. Base knowledge of C and Assembly through CS50X
   7. Git
