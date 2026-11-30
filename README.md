@@ -4,7 +4,7 @@ Just like Homers epic of the journey of Odysseus, This is my documentation of hi
 
 
 Goals:
-  1. Learn Python using the book Automate the Boring Stuff
+  1. Learn Python using the book Automate the Boring Stuff (vid ref: [Learning_Python](https://youtube.com/playlist?list=PLiEts138s9P0aG6soKBoMsmJrwIOPXoXR&si=gFD-uglmxnW-z8nB) )
   2. Learn Linux using LinuxJourney and do what you learnt on OverTheWire Bandit
   3. Network+ and Security+ by Professor Messer
   4. Start getting familiar with popular tools like Metasploit, Portswigger and Wireshark
